@@ -6,9 +6,13 @@ const About = () => {
       <div className="about-me">
         <h3 className="title">About Me</h3>
         <p className="para">
-          Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic quis
-          dolores numquam iusto Ratione earum ducimus autem id iure pariatur
-          dolorum quae maiores.
+          Full Stack AI Engineer with hands-on experience architecting and
+          deploying LLM-powered applications and multi-agent systems using
+          LangChain, LangGraph, RAG, and vector databases. I build scalable
+          microservices with Node.js, React.js, and TypeScript, and deploy them
+          on AWS with Docker and GitHub Actions CI/CD pipelines. My work spans
+          prompt engineering, semantic search, agent orchestration, and
+          production-grade full-stack development.
         </p>
       </div>
     </div>
